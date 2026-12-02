@@ -170,6 +170,15 @@
       "pub_date": "Wed, 02 Sep 2026 11:30:00 +0000"
     },
     {
+      "id": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a235a2-f03d-720d-8c5f-a96245d7442d/2026-12-02-de-nationale-nieuwsquiz-met-fien-gerritsen",
+      "title": "NNQ: 02-12-2026",
+      "raw_title": "zoeken",
+      "description": "zoeken",
+      "url": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a235a2-f03d-720d-8c5f-a96245d7442d/2026-12-02-de-nationale-nieuwsquiz-met-fien-gerritsen",
+      "audio_url": "https://entry.cdn.npoaudio.nl/handle/RCRSA1_0291492660670.mp3",
+      "pub_date": "Wed, 02 Dec 2026 11:30:00 +0000"
+    },
+    {
       "id": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a0ebd7-cccb-718a-af8a-6beb0715b186/2026-09-29-de-nationale-nieuwsquiz-met-thijs-brink",
       "title": "NNQ: 29-09-2026",
       "raw_title": "zoeken",
@@ -525,15 +534,6 @@
       "url": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a0f614-ddf6-72a7-ac19-b970b76f1221/2026-10-01-de-nationale-nieuwsquiz-met-patrick-van-der-schaaf",
       "audio_url": "https://entry.cdn.npoaudio.nl/handle/RCRSA1_0824385936220.mp3",
       "pub_date": "Thu, 01 Oct 2026 11:30:00 +0000"
-    },
-    {
-      "id": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a22b62-ff36-72cb-a49a-81bc80302b4c/2026-11-30-de-nationale-nieuwsquiz-met-maarten-spaargaren",
-      "title": "NNQ: 30-11-2026",
-      "raw_title": "zoeken",
-      "description": "zoeken",
-      "url": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a22b62-ff36-72cb-a49a-81bc80302b4c/2026-11-30-de-nationale-nieuwsquiz-met-maarten-spaargaren",
-      "audio_url": "https://entry.cdn.npoaudio.nl/handle/RCRSA1_0687409574047.mp3",
-      "pub_date": "Mon, 30 Nov 2026 11:30:00 +0000"
     }
   ]
 }
