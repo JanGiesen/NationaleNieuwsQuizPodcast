@@ -305,6 +305,15 @@
       "pub_date": "Tue, 08 Sep 2026 11:30:00 +0000"
     },
     {
+      "id": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a254a2-b0d4-7343-ab54-9b9fafc6397e/2026-12-08-de-nationale-nieuwsquiz-met-marco-terlouw",
+      "title": "NNQ: 08-12-2026",
+      "raw_title": "zoeken",
+      "description": "zoeken",
+      "url": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a254a2-b0d4-7343-ab54-9b9fafc6397e/2026-12-08-de-nationale-nieuwsquiz-met-marco-terlouw",
+      "audio_url": "https://entry.cdn.npoaudio.nl/handle/RCRSA1_0101668413892.mp3",
+      "pub_date": "Tue, 08 Dec 2026 11:30:00 +0000"
+    },
+    {
       "id": "https://www.nporadio1.nl/fragmenten/spraakmakers/019f3b5d-e4cd-71e3-815d-32fc06e14184/2026-07-07-de-nationale-nieuwsquiz-met-willem-kruithof",
       "title": "zoeken",
       "description": "",
@@ -525,15 +534,6 @@
       "url": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a065f2-5964-714f-b9a1-f4e260ad5794/2026-09-03-de-nationale-nieuwsquiz-met-toby-altena",
       "audio_url": "https://entry.cdn.npoaudio.nl/handle/RCRSA1_0466292647683.mp3",
       "pub_date": "Thu, 03 Sep 2026 11:30:00 +0000"
-    },
-    {
-      "id": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a0f614-ddf6-72a7-ac19-b970b76f1221/2026-10-01-de-nationale-nieuwsquiz-met-patrick-van-der-schaaf",
-      "title": "NNQ: 01-10-2026",
-      "raw_title": "zoeken",
-      "description": "zoeken",
-      "url": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a0f614-ddf6-72a7-ac19-b970b76f1221/2026-10-01-de-nationale-nieuwsquiz-met-patrick-van-der-schaaf",
-      "audio_url": "https://entry.cdn.npoaudio.nl/handle/RCRSA1_0824385936220.mp3",
-      "pub_date": "Thu, 01 Oct 2026 11:30:00 +0000"
     }
   ]
 }
