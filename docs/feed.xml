@@ -128,6 +128,14 @@
       <enclosure url="https://entry.cdn.npoaudio.nl/handle/RCRSA1_0145647883047.mp3" type="audio/mpeg" />
     </item>
     <item>
+      <title>NNQ: 09-12-2026</title>
+      <link>https://www.nporadio1.nl/fragmenten/spraakmakers/01a259df-1128-7072-890a-f30bfcdf6980/2026-12-09-de-nationale-nieuwsquiz-met-john-van-der-maden</link>
+      <guid isPermaLink="false">https://www.nporadio1.nl/fragmenten/spraakmakers/01a259df-1128-7072-890a-f30bfcdf6980/2026-12-09-de-nationale-nieuwsquiz-met-john-van-der-maden</guid>
+      <pubDate>Wed, 09 Dec 2026 11:30:00 +0000</pubDate>
+      <description>zoeken</description>
+      <enclosure url="https://entry.cdn.npoaudio.nl/handle/RCRSA1_0784621430583.mp3" type="audio/mpeg" />
+    </item>
+    <item>
       <title>NNQ: 08-07-2026</title>
       <link>https://www.nporadio1.nl/fragmenten/spraakmakers/019f4059-3d9d-7196-ba1f-517d687bedb9/2026-07-08-de-nationale-nieuwsquiz-met-stan-evers</link>
       <guid isPermaLink="false">https://www.nporadio1.nl/fragmenten/spraakmakers/019f4059-3d9d-7196-ba1f-517d687bedb9/2026-07-08-de-nationale-nieuwsquiz-met-stan-evers</guid>
@@ -486,14 +494,6 @@
       <pubDate>Thu, 05 Nov 2026 11:30:00 +0000</pubDate>
       <description>zoeken</description>
       <enclosure url="https://entry.cdn.npoaudio.nl/handle/RCRSA1_0478525303595.mp3" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>NNQ: 03-09-2026</title>
-      <link>https://www.nporadio1.nl/fragmenten/spraakmakers/01a065f2-5964-714f-b9a1-f4e260ad5794/2026-09-03-de-nationale-nieuwsquiz-met-toby-altena</link>
-      <guid isPermaLink="false">https://www.nporadio1.nl/fragmenten/spraakmakers/01a065f2-5964-714f-b9a1-f4e260ad5794/2026-09-03-de-nationale-nieuwsquiz-met-toby-altena</guid>
-      <pubDate>Thu, 03 Sep 2026 11:30:00 +0000</pubDate>
-      <description>zoeken</description>
-      <enclosure url="https://entry.cdn.npoaudio.nl/handle/RCRSA1_0466292647683.mp3" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
