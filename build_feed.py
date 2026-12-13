@@ -83,7 +83,6 @@ FRAGMENT_HREF_RE = re.compile(r'href="(/fragmenten/spraakmakers/[^"]+)"')
 # og:title is unique and reliable, so use that first.
 OG_TITLE_RE = re.compile(r'<meta property="og:title" content="([^"]*)"')
 TITLE_TAG_RE = re.compile(r"<title>([^<]+)</title>")
-DESCRIPTION_META_RE = re.compile(r'<meta name="description" content="([^"]*)"')
 DATE_IN_URL_RE = re.compile(r"(\d{4})-(\d{2})-(\d{2})")
 
 
@@ -165,9 +164,6 @@ def parse_fragment(url):
             else url
         )
 
-    desc_m = DESCRIPTION_META_RE.search(html)
-    description = unescape(desc_m.group(1)).strip() if desc_m else raw_title
-
     date_m = DATE_IN_URL_RE.search(url)
     if date_m:
         year, month, day = (
@@ -176,18 +172,17 @@ def parse_fragment(url):
             int(date_m.group(3)),
         )
         pub_date = datetime(year, month, day, 11, 30, tzinfo=timezone.utc)
-        date_str = f"{day:02d}-{month:02d}-{year:04d}"
+        title = format_nnq_title(year, month, day)
     else:
         pub_date = datetime.now(timezone.utc)
-        date_str = pub_date.strftime("%d-%m-%Y")
+        title = format_nnq_title(pub_date.year, pub_date.month, pub_date.day)
 
     audio_url = find_audio_url(html)
 
     return {
         "id": url,
-        "title": f"NNQ: {date_str}",
+        "title": title,
         "raw_title": raw_title,
-        "description": description,
         "url": url,
         "audio_url": audio_url,
         "pub_date": pub_date.strftime("%a, %d %b %Y %H:%M:%S +0000"),
@@ -207,14 +202,29 @@ def save_state(state):
         json.dump(state, f, ensure_ascii=False, indent=2)
 
 
+DUTCH_WEEKDAYS = [
+    "Maandag", "Dinsdag", "Woensdag", "Donderdag", "Vrijdag", "Zaterdag", "Zondag",
+]
+DUTCH_MONTHS = [
+    "januari", "februari", "maart", "april", "mei", "juni",
+    "juli", "augustus", "september", "oktober", "november", "december",
+]
+
+
+def format_nnq_title(year, month, day):
+    """e.g. 'NNQ: Vrijdag 10 december'."""
+    weekday = DUTCH_WEEKDAYS[datetime(year, month, day).weekday()]
+    return f"NNQ: {weekday} {day} {DUTCH_MONTHS[month - 1]}"
+
+
 def display_title(ep):
-    """NNQ: DD-MM-YYYY, recomputed from the URL every time so that older
-    entries (parsed before this format existed) are fixed automatically,
-    without needing to re-scrape them."""
+    """Recomputed from the URL every time so that older entries (parsed
+    before this format existed) are fixed automatically, without needing
+    to re-scrape them."""
     date_m = DATE_IN_URL_RE.search(ep.get("id") or ep.get("url", ""))
     if date_m:
-        year, month, day = date_m.groups()
-        return f"NNQ: {day}-{month}-{year}"
+        year, month, day = (int(g) for g in date_m.groups())
+        return format_nnq_title(year, month, day)
     return ep.get("title") or "NNQ"
 
 
@@ -227,7 +237,6 @@ def build_rss(episodes):
     for ep in episodes:
         if not ep.get("audio_url"):
             continue
-        description = ep.get("description") or ep.get("raw_title") or ""
         items.append(
             f"""
     <item>
@@ -235,7 +244,7 @@ def build_rss(episodes):
       <link>{escape(ep['url'])}</link>
       <guid isPermaLink="false">{escape(ep['id'])}</guid>
       <pubDate>{ep['pub_date']}</pubDate>
-      <description>{escape(description)}</description>
+      <description></description>
       <enclosure url="{escape(ep['audio_url'])}" type="audio/mpeg" />
     </item>"""
         )
