@@ -41,6 +41,14 @@
       "pub_date": "Wed, 23 Sep 2026 11:30:00 +0000"
     },
     {
+      "id": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a2a1ea-7735-71ac-8ddd-73310233eeaf/2026-12-23-de-nationale-nieuwsquiz-met-erik-van-roon",
+      "title": "NNQ: Woensdag 23 december",
+      "raw_title": "zoeken",
+      "url": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a2a1ea-7735-71ac-8ddd-73310233eeaf/2026-12-23-de-nationale-nieuwsquiz-met-erik-van-roon",
+      "audio_url": "https://entry.cdn.npoaudio.nl/handle/RCRSA1_0625875140904.mp3",
+      "pub_date": "Wed, 23 Dec 2026 11:30:00 +0000"
+    },
+    {
       "id": "https://www.nporadio1.nl/fragmenten/spraakmakers/019f887e-1aad-729a-946c-f260267671e0/2026-07-22-de-nationale-nieuwsquiz-met-mike-gerrits",
       "title": "NNQ: Woensdag 22 juli",
       "raw_title": "zoeken",
@@ -467,14 +475,6 @@
       "url": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a1cf11-a0ae-7203-b06d-2d1d57d99100/2026-11-12-de-nationale-nieuwsquiz-met-kees-harte",
       "audio_url": "https://entry.cdn.npoaudio.nl/handle/RCRSA1_0399620035509.mp3",
       "pub_date": "Thu, 12 Nov 2026 11:30:00 +0000"
-    },
-    {
-      "id": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a089f3-d9fd-70b8-9509-aa60cce2ada6/2026-09-10-de-nationale-nieuwsquiz-met-louis-de-mast",
-      "title": "NNQ: Donderdag 10 september",
-      "raw_title": "zoeken",
-      "url": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a089f3-d9fd-70b8-9509-aa60cce2ada6/2026-09-10-de-nationale-nieuwsquiz-met-louis-de-mast",
-      "audio_url": "https://entry.cdn.npoaudio.nl/handle/RCRSA1_0908389620383.mp3",
-      "pub_date": "Thu, 10 Sep 2026 11:30:00 +0000"
     }
   ]
 }
