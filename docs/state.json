@@ -398,6 +398,14 @@
       "pub_date": "Thu, 24 Sep 2026 11:30:00 +0000"
     },
     {
+      "id": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a2a6fc-72a9-728a-a855-e242e38ccc96/2026-12-24-de-nationale-nieuwsquiz-victor-de-la-fosse",
+      "title": "NNQ: Donderdag 24 december",
+      "raw_title": "zoeken",
+      "url": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a2a6fc-72a9-728a-a855-e242e38ccc96/2026-12-24-de-nationale-nieuwsquiz-victor-de-la-fosse",
+      "audio_url": "https://entry.cdn.npoaudio.nl/handle/RCRSA1_0135953389686.mp3",
+      "pub_date": "Thu, 24 Dec 2026 11:30:00 +0000"
+    },
+    {
       "id": "https://www.nporadio1.nl/fragmenten/spraakmakers/019f8d42-8257-72eb-b5c6-ca53c7bcdfbf/2026-07-23-de-nationale-nieuwsquiz-met-silke-schonenberg",
       "title": "NNQ: Donderdag 23 juli",
       "raw_title": "zoeken",
@@ -467,14 +475,6 @@
       "url": "https://www.nporadio1.nl/fragmenten/spraakmakers/019ffaa0-685f-724d-b16f-aecfde18501d/2026-08-13-de-nationale-nieuwsquiz-met-hadassa-van-zuthem",
       "audio_url": "https://entry.cdn.npoaudio.nl/handle/RCRSA1_1067061133907.mp3",
       "pub_date": "Thu, 13 Aug 2026 11:30:00 +0000"
-    },
-    {
-      "id": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a1cf11-a0ae-7203-b06d-2d1d57d99100/2026-11-12-de-nationale-nieuwsquiz-met-kees-harte",
-      "title": "NNQ: Donderdag 12 november",
-      "raw_title": "zoeken",
-      "url": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a1cf11-a0ae-7203-b06d-2d1d57d99100/2026-11-12-de-nationale-nieuwsquiz-met-kees-harte",
-      "audio_url": "https://entry.cdn.npoaudio.nl/handle/RCRSA1_0399620035509.mp3",
-      "pub_date": "Thu, 12 Nov 2026 11:30:00 +0000"
     }
   ]
 }
