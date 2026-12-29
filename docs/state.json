@@ -191,6 +191,14 @@
       "pub_date": "Tue, 29 Sep 2026 11:30:00 +0000"
     },
     {
+      "id": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a2c148-a47f-7349-938c-55d5f4c952c7/2026-12-29-de-nationale-nieuwsquiz-els-buntsma",
+      "title": "NNQ: Dinsdag 29 december",
+      "raw_title": "zoeken",
+      "url": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a2c148-a47f-7349-938c-55d5f4c952c7/2026-12-29-de-nationale-nieuwsquiz-els-buntsma",
+      "audio_url": "https://entry.cdn.npoaudio.nl/handle/RCRSA1_0561043058074.mp3",
+      "pub_date": "Tue, 29 Dec 2026 11:30:00 +0000"
+    },
+    {
       "id": "https://www.nporadio1.nl/fragmenten/spraakmakers/019fa74c-709b-71a0-99ad-15050574ba09/2026-07-28-de-nationale-nieuwsquiz-met-silke-visser",
       "title": "NNQ: Dinsdag 28 juli",
       "raw_title": "zoeken",
@@ -467,14 +475,6 @@
       "url": "https://www.nporadio1.nl/fragmenten/spraakmakers/01a13e0a-2822-723d-8c6b-3a4713787dc8/2026-10-15-de-nationale-nieuwsquiz-met-rennie-rijpma",
       "audio_url": "https://entry.cdn.npoaudio.nl/handle/RCRSA1_1020207928635.mp3",
       "pub_date": "Thu, 15 Oct 2026 11:30:00 +0000"
-    },
-    {
-      "id": "https://www.nporadio1.nl/fragmenten/spraakmakers/019ffaa0-685f-724d-b16f-aecfde18501d/2026-08-13-de-nationale-nieuwsquiz-met-hadassa-van-zuthem",
-      "title": "NNQ: Donderdag 13 augustus",
-      "raw_title": "zoeken",
-      "url": "https://www.nporadio1.nl/fragmenten/spraakmakers/019ffaa0-685f-724d-b16f-aecfde18501d/2026-08-13-de-nationale-nieuwsquiz-met-hadassa-van-zuthem",
-      "audio_url": "https://entry.cdn.npoaudio.nl/handle/RCRSA1_1067061133907.mp3",
-      "pub_date": "Thu, 13 Aug 2026 11:30:00 +0000"
     }
   ]
 }
