@@ -24,6 +24,14 @@
       <enclosure url="https://entry.cdn.npoaudio.nl/handle/RCRSA1_0149337660872.mp3" type="audio/mpeg" />
     </item>
     <item>
+      <title>NNQ: Woensdag 30 december</title>
+      <link>https://www.nporadio1.nl/fragmenten/spraakmakers/01a2c5f5-e4aa-73ad-be99-ef9f55551791/2026-12-30-de-nationale-nieuwsquiz-met-joep-langeveld</link>
+      <guid isPermaLink="false">https://www.nporadio1.nl/fragmenten/spraakmakers/01a2c5f5-e4aa-73ad-be99-ef9f55551791/2026-12-30-de-nationale-nieuwsquiz-met-joep-langeveld</guid>
+      <pubDate>Wed, 30 Dec 2026 11:30:00 +0000</pubDate>
+      <description></description>
+      <enclosure url="https://entry.cdn.npoaudio.nl/handle/RCRSA1_0684591885294.mp3" type="audio/mpeg" />
+    </item>
+    <item>
       <title>NNQ: Woensdag 29 juli</title>
       <link>https://www.nporadio1.nl/fragmenten/spraakmakers/019fac7b-14ad-728a-9875-06cf08c0de48/2026-07-29-de-nationale-nieuwsquiz-met-roberto-diaz-varas</link>
       <guid isPermaLink="false">https://www.nporadio1.nl/fragmenten/spraakmakers/019fac7b-14ad-728a-9875-06cf08c0de48/2026-07-29-de-nationale-nieuwsquiz-met-roberto-diaz-varas</guid>
@@ -486,14 +494,6 @@
       <pubDate>Thu, 16 Jul 2026 11:30:00 +0000</pubDate>
       <description></description>
       <enclosure url="https://entry.cdn.npoaudio.nl/handle/RCRSA1_0751836978024.mp3" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>NNQ: Donderdag 15 oktober</title>
-      <link>https://www.nporadio1.nl/fragmenten/spraakmakers/01a13e0a-2822-723d-8c6b-3a4713787dc8/2026-10-15-de-nationale-nieuwsquiz-met-rennie-rijpma</link>
-      <guid isPermaLink="false">https://www.nporadio1.nl/fragmenten/spraakmakers/01a13e0a-2822-723d-8c6b-3a4713787dc8/2026-10-15-de-nationale-nieuwsquiz-met-rennie-rijpma</guid>
-      <pubDate>Thu, 15 Oct 2026 11:30:00 +0000</pubDate>
-      <description></description>
-      <enclosure url="https://entry.cdn.npoaudio.nl/handle/RCRSA1_1020207928635.mp3" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
